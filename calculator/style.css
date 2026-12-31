@@ -1,0 +1,92 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    background: #e7eee9;
+    color: #17352e;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    width: 100%;
+    max-width: 400px;
+    padding: 26px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 12px 36px #123a301a;
+}
+
+h1 {
+    margin: 0 0 20px;
+    font-size: 26px;
+}
+
+.screen {
+    background: #17352e;
+    color: #d4fa98;
+    padding: 18px;
+    border-radius: 12px;
+    margin-bottom: 22px;
+}
+
+output {
+    display: block;
+    text-align: right;
+    font: bold 28px monospace;
+    margin-top: 10px;
+    overflow-wrap: anywhere;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input, select, button {
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    color: inherit;
+}
+
+input, select {
+    width: 100%;
+    background: white;
+    border: 1px solid #94aaa3;
+    margin: 7px 0 18px;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 6px;
+}
+
+button {
+    flex: 2;
+    background: #c0ef82;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button[type="reset"] {
+    flex: 1;
+    background: #e7eee9;
+}
+
+button:hover {
+    background: #17352e;
+    color: white;
+}
+
+:focus-visible {
+    outline: 3px solid #087064;
+    outline-offset: 2px;
+}
